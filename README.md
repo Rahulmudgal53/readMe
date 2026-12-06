@@ -1,6 +1,11 @@
 # Rahul Mudgal
 
-![Rahul Mudgal, Engineer at Nagarro. React interfaces for complex workflows.](./rahul-portfolio-banner.gif)
+![Full portfolio design: React engineering introduction, side-by-side Forum and Book Store projects, Nagarro experience, toolkit, and contact section.](./rahul-portfolio-full-preview.png)
+
+**[Open the live portfolio](https://rahul-mudgal-portfolio.netlify.app/)** · **[Global Investors Forum](https://www.global-investors-forum.com/)** · **[Book Store source](https://github.com/Rahulmudgal53/BookStore-App)** · **[LinkedIn](https://www.linkedin.com/in/mudgalrahul/)** · **[Email](mailto:Contact.rahulmudgal@gmail.com)**
+
+<details>
+<summary>Read the portfolio as text</summary>
 
 **Software Engineer at Nagarro · React & JavaScript · Delhi, India**
 
@@ -14,14 +19,12 @@ I build React interfaces for complex workflows. I’ve shipped a live summit fro
 
 | **01 · Global Investors Forum** |
 | :--- |
-| [![Open the Global Investors Forum live website](./rahul-forum-cover.png)](https://www.global-investors-forum.com/) |
 | **LIVE REACT WEBSITE** · React, Tailwind CSS, React Router, GSAP |
 | Built the live summit frontend: responsive programme and speaker pages, expandable ticket details, reusable FAQs, and registration and sponsorship enquiry forms. |
 | **[Open the live summit website →](https://www.global-investors-forum.com/)** |
 
 | **02 · MERN Book Store** |
 | :--- |
-| [![Open the MERN Book Store source code](./rahul-book-store-cover.png)](https://github.com/Rahulmudgal53/BookStore-App) |
 | **FULL-STACK PROJECT** · React, Node.js, Express, MongoDB |
 | Built an author and reader portal with role-based access, draft and published states, and a catalogue with search, filters, sorting, and pagination. |
 | **[Explore the source code →](https://github.com/Rahulmudgal53/BookStore-App)** |
@@ -66,3 +69,5 @@ Use `npm run build` to generate `dist/` and `npm run preview` to check it. On Ne
 ## Let’s talk frontend
 
 Open to frontend and frontend-leaning full-stack roles. [Connect on LinkedIn](https://www.linkedin.com/in/mudgalrahul/) or [email me](mailto:Contact.rahulmudgal@gmail.com).
+
+</details>
