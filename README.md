@@ -6,22 +6,19 @@
 
 | React interfaces for complex workflows | Engineering highlights |
 | :--- | :--- |
-| I build responsive React interfaces and full-stack web apps. At Nagarro, I investigate application defects and validate releases. | **12+** enterprise applications in my Nagarro scope. |
-| **[See my work ↓](#selected-work)** · **[LinkedIn ↗](https://www.linkedin.com/in/mudgalrahul/)** | **01** live React summit website, from programme to registration. |
+| I built the React frontend for a live summit, from the speaker programme to registration. At Nagarro, I trace production defects and verify fixes. | **12+ enterprise applications** in my Nagarro scope. |
+| **[Explore the live summit ↗](https://www.global-investors-forum.com/)** · **[View the Book Store code ↗](https://github.com/Rahulmudgal53/BookStore-App)** | **Promoted to Engineer** from Associate Software Engineer. |
 
 ---
 
 ## Selected work
 
-### See what I built.
-
 | 01 · Global Investors Forum | 02 · MERN Book Store |
 | :--- | :--- |
+| **[Live demo ↗](https://www.global-investors-forum.com/)** | **[View source ↗](https://github.com/Rahulmudgal53/BookStore-App)** |
 | [![Open the Global Investors Forum live site](./rahul-forum-cover.png)](https://www.global-investors-forum.com/) | [![Open the MERN Book Store source code](./rahul-book-store-cover.png)](https://github.com/Rahulmudgal53/BookStore-App) |
-| **Live React website** | **Full-stack project · Source code** |
-| Built the summit frontend, including responsive event pages, expandable ticket details, FAQs, and registration and sponsorship enquiry forms. | Built an author and reader portal with role-based access, draft and published states, and a catalogue with search, filters, sorting, and pagination. |
+| **From agenda to registration.** I built the summit pages so visitors could find speakers, compare ticket options, and register or send a sponsorship enquiry. | **Two roles, one catalogue.** Readers can find books with search, filters, and sorting. Authors can manage drafts and publish through a separate role-based flow. |
 | `React` `Tailwind CSS` `React Router` `GSAP` | `React` `Node.js` `Express` `MongoDB` |
-| **[Open the summit website ↗](https://www.global-investors-forum.com/)** | **[Review the source code ↗](https://github.com/Rahulmudgal53/BookStore-App)** |
 
 [Also: React E-commerce Store with Redux cart](https://github.com/Rahulmudgal53/E-commerce-Store)
 
