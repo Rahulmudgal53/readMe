@@ -10,19 +10,17 @@ I build React interfaces for complex workflows. I’ve shipped a live summit fro
 
 ## Selected work
 
-### 01 · Global Investors Forum
-**Live React website** · React, Tailwind CSS, React Router, GSAP
+| **01 · Global Investors Forum** |
+| :--- |
+| **LIVE REACT WEBSITE** · React, Tailwind CSS, React Router, GSAP |
+| Built the live summit frontend: responsive programme and speaker pages, expandable ticket details, reusable FAQs, and registration and sponsorship enquiry forms. |
+| **[Open the live summit website →](https://www.global-investors-forum.com/)** |
 
-I built the summit frontend so visitors could explore the programme, see who was speaking, compare ticket options, and register in one place. I built responsive event pages, expandable ticket details, FAQs, and registration and sponsorship enquiry forms.
-
-**[Open the live summit website →](https://www.global-investors-forum.com/)**
-
-### 02 · MERN Book Store
-**Full-stack project** · React, Node.js, Express, MongoDB
-
-I built an author and reader portal with role-based access, draft and published book states, and a catalogue with search, filters, sorting, and pagination.
-
-**[Explore the source code →](https://github.com/Rahulmudgal53/BookStore-App)**
+| **02 · MERN Book Store** |
+| :--- |
+| **FULL-STACK PROJECT** · React, Node.js, Express, MongoDB |
+| Built an author and reader portal with role-based access, draft and published states, and a catalogue with search, filters, sorting, and pagination. |
+| **[Explore the source code →](https://github.com/Rahulmudgal53/BookStore-App)** |
 
 Also: [React E-commerce Store with Redux cart](https://github.com/Rahulmudgal53/E-commerce-Store).
 
