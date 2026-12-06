@@ -1,36 +1,54 @@
-# Namaste Ji, I’m Rahul Mudgal 👋
+# Rahul Mudgal
 
 **Software Engineer at Nagarro · React & JavaScript · Delhi, India**
 
-I build responsive web interfaces and full-stack projects. At Nagarro, I investigate production defects, trace issues through logs and SQL, test fixes, and validate releases across a portfolio of 12+ enterprise applications.
+I build React interfaces for complex workflows. I’ve shipped a live summit frontend, built a full-stack bookstore, and investigated production defects across 12+ enterprise applications at Nagarro.
 
-[Live portfolio](https://rahul-mudgal-portfolio.netlify.app/) · [Portfolio source](https://github.com/Rahulmudgal53/Rahul-Portfolio) · [LinkedIn](https://www.linkedin.com/in/mudgalrahul/) · [Email](mailto:Contact.rahulmudgal@gmail.com)
+[Live portfolio](https://rahul-mudgal-portfolio.netlify.app/) · [Selected work](#selected-work) · [Experience](#experience) · [LinkedIn](https://www.linkedin.com/in/mudgalrahul/) · [Email](mailto:Contact.rahulmudgal@gmail.com)
+
+---
 
 ## Selected work
 
-| Project | What I built |
-| --- | --- |
-| [Global Investors Forum ↗](https://www.global-investors-forum.com/) | The frontend for a live summit: responsive event pages, expandable ticket details, reusable FAQs, and registration and sponsorship enquiry forms. Built with React, Tailwind CSS, React Router, and GSAP. |
-| [MERN Book Store ↗](https://github.com/Rahulmudgal53/BookStore-App) | An author and reader portal with role-based access, book management, and catalogue search, filtering, sorting, and pagination. |
-| [E-commerce Store ↗](https://github.com/Rahulmudgal53/E-commerce-Store) | A responsive React storefront with product views and shared cart state using Redux. |
+### 01 · Global Investors Forum
+**Live React website** · React, Tailwind CSS, React Router, GSAP
+
+I built the summit frontend so visitors could explore the programme, see who was speaking, compare ticket options, and register in one place. I built responsive event pages, expandable ticket details, FAQs, and registration and sponsorship enquiry forms.
+
+**[Open the live summit website →](https://www.global-investors-forum.com/)**
+
+### 02 · MERN Book Store
+**Full-stack project** · React, Node.js, Express, MongoDB
+
+I built an author and reader portal with role-based access, draft and published book states, and a catalogue with search, filters, sorting, and pagination.
+
+**[Explore the source code →](https://github.com/Rahulmudgal53/BookStore-App)**
+
+Also: [React E-commerce Store with Redux cart](https://github.com/Rahulmudgal53/E-commerce-Store).
+
+---
 
 ## Experience
 
-- **Nagarro · Engineer** | March 2025–present. Promoted from Associate Software Engineer to Engineer. Investigate application issues with logs, SQL, and code-level debugging, and validate releases with engineering and infrastructure teams.
-- **Global Investors Forum · AI-Assisted Full Stack Developer** | September 2024–March 2025. Built the live summit’s React frontend, from event information and ticket details to registration and enquiry forms.
+**Nagarro · Engineer** · March 2025–Present  
+Promoted from Associate Software Engineer. Investigate defects across 12+ enterprise applications using logs, SQL, and code-level debugging. Document root causes, test fixes, and validate releases.
 
-## Tools I use
+**Global Investors Forum · AI-Assisted Full Stack Developer** · September 2024–March 2025  
+Built the summit’s live React frontend, from event information and ticket details to registration and enquiry forms.
+
+## Toolkit
 
 - **Frontend:** React, JavaScript, Tailwind CSS, React Router, GSAP, Redux Toolkit
-- **Backend and data:** Node.js, Express, REST APIs, MongoDB, SQL
-- **Engineering practice:** Git, code-level debugging, root-cause analysis, release validation
+- **Backend & data:** Node.js, Express, REST APIs, MongoDB, SQL
+- **Engineering:** Git, code-level debugging, root-cause analysis, release validation
 
 **Education:** B.Tech in Computer Science and Engineering, 2024  
 **Hackathons:** Smart India Hackathon 2022, Flipkart Grid 5.0, and the GfG Great India Hackathon
 
-## Run the portfolio locally
+<details>
+<summary>Run the portfolio locally</summary>
 
-The [portfolio repo](https://github.com/Rahulmudgal53/Rahul-Portfolio) uses React 18, Vite, Tailwind CSS, and ESLint. It is hosted on Netlify.
+[Portfolio source](https://github.com/Rahulmudgal53/Rahul-Portfolio) · React 18, Vite, Tailwind CSS, ESLint
 
 ```bash
 git clone https://github.com/Rahulmudgal53/Rahul-Portfolio.git
@@ -39,4 +57,10 @@ npm ci
 npm run dev
 ```
 
-Use `npm run build` to generate `dist/` and `npm run preview` to check the production build locally. For Netlify, set the build command to `npm run build` and the publish directory to `dist`. Portfolio sections live in `src/Components/Resume/`; static assets are in `public/` and `src/assets/`. If you reuse the code, replace the Web3Forms configuration and résumé download URL before deploying.
+Use `npm run build` to generate `dist/` and `npm run preview` to check it. On Netlify, use `npm run build` and publish `dist/`. Sections are in `src/Components/Resume/`; assets are in `public/` and `src/assets/`. Replace the Web3Forms configuration and résumé link before deploying a copy.
+
+</details>
+
+## Let’s talk frontend
+
+Open to frontend and frontend-leaning full-stack roles. [Connect on LinkedIn](https://www.linkedin.com/in/mudgalrahul/) or [email me](mailto:Contact.rahulmudgal@gmail.com).
