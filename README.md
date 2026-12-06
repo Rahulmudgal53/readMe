@@ -1,54 +1,57 @@
 # Rahul Mudgal
 
-![Full portfolio design: React engineering introduction, side-by-side Forum and Book Store projects, Nagarro experience, toolkit, and contact section.](./rahul-portfolio-full-preview.png)
-
-**[Open the live portfolio](https://rahul-mudgal-portfolio.netlify.app/)** · **[Global Investors Forum](https://www.global-investors-forum.com/)** · **[Book Store source](https://github.com/Rahulmudgal53/BookStore-App)** · **[LinkedIn](https://www.linkedin.com/in/mudgalrahul/)** · **[Email](mailto:Contact.rahulmudgal@gmail.com)**
-
-<details>
-<summary>Read the portfolio as text</summary>
-
 **Software Engineer at Nagarro · React & JavaScript · Delhi, India**
 
-I build React interfaces for complex workflows. I’ve shipped a live summit frontend, built a full-stack bookstore, and investigated production defects across 12+ enterprise applications at Nagarro.
+[Portfolio](https://rahul-mudgal-portfolio.netlify.app/) · [Work](#selected-work) · [Experience](#experience) · [Contact](#contact)
 
-[Live portfolio](https://rahul-mudgal-portfolio.netlify.app/) · [Selected work](#selected-work) · [Experience](#experience) · [LinkedIn](https://www.linkedin.com/in/mudgalrahul/) · [Email](mailto:Contact.rahulmudgal@gmail.com)
+| React interfaces for complex workflows | Engineering highlights |
+| :--- | :--- |
+| I build responsive React interfaces and full-stack web apps. At Nagarro, I investigate application defects and validate releases. | **12+** enterprise applications in my Nagarro scope. |
+| **[See my work ↓](#selected-work)** · **[LinkedIn ↗](https://www.linkedin.com/in/mudgalrahul/)** | **01** live React summit website, from programme to registration. |
 
 ---
 
 ## Selected work
 
-| **01 · Global Investors Forum** |
-| :--- |
-| **LIVE REACT WEBSITE** · React, Tailwind CSS, React Router, GSAP |
-| Built the live summit frontend: responsive programme and speaker pages, expandable ticket details, reusable FAQs, and registration and sponsorship enquiry forms. |
-| **[Open the live summit website →](https://www.global-investors-forum.com/)** |
+### See what I built.
 
-| **02 · MERN Book Store** |
-| :--- |
-| **FULL-STACK PROJECT** · React, Node.js, Express, MongoDB |
-| Built an author and reader portal with role-based access, draft and published states, and a catalogue with search, filters, sorting, and pagination. |
-| **[Explore the source code →](https://github.com/Rahulmudgal53/BookStore-App)** |
+| 01 · Global Investors Forum | 02 · MERN Book Store |
+| :--- | :--- |
+| [![Open the Global Investors Forum live site](./rahul-forum-cover.png)](https://www.global-investors-forum.com/) | [![Open the MERN Book Store source code](./rahul-book-store-cover.png)](https://github.com/Rahulmudgal53/BookStore-App) |
+| **Live React website** | **Full-stack project · Source code** |
+| Built the summit frontend, including responsive event pages, expandable ticket details, FAQs, and registration and sponsorship enquiry forms. | Built an author and reader portal with role-based access, draft and published states, and a catalogue with search, filters, sorting, and pagination. |
+| `React` `Tailwind CSS` `React Router` `GSAP` | `React` `Node.js` `Express` `MongoDB` |
+| **[Open the summit website ↗](https://www.global-investors-forum.com/)** | **[Review the source code ↗](https://github.com/Rahulmudgal53/BookStore-App)** |
 
-Also: [React E-commerce Store with Redux cart](https://github.com/Rahulmudgal53/E-commerce-Store).
+[Also: React E-commerce Store with Redux cart](https://github.com/Rahulmudgal53/E-commerce-Store)
 
 ---
 
 ## Experience
 
-**Nagarro · Engineer** · March 2025–Present  
-Promoted from Associate Software Engineer. Investigate defects across 12+ enterprise applications using logs, SQL, and code-level debugging. Document root causes, test fixes, and validate releases.
-
-**Global Investors Forum · AI-Assisted Full Stack Developer** · September 2024–March 2025  
-Built the summit’s live React frontend, from event information and ticket details to registration and enquiry forms.
+| From interface to production | Experience |
+| :--- | :--- |
+| March 2025–present | **Nagarro · Engineer**<br>Promoted from Associate Software Engineer. Investigate defects across 12+ enterprise applications using logs, SQL, and code-level debugging. Document root causes, test fixes, and validate releases. |
+| September 2024–March 2025 | **Global Investors Forum · AI-Assisted Full Stack Developer**<br>Built the summit’s React frontend, including event information, interactive ticket details, registration, and enquiry forms. |
 
 ## Toolkit
 
-- **Frontend:** React, JavaScript, Tailwind CSS, React Router, GSAP, Redux Toolkit
-- **Backend & data:** Node.js, Express, REST APIs, MongoDB, SQL
-- **Engineering:** Git, code-level debugging, root-cause analysis, release validation
+### Tools I use.
 
-**Education:** B.Tech in Computer Science and Engineering, 2024  
+| Frontend | Backend and data | Engineering practice |
+| :--- | :--- | :--- |
+| React, JavaScript, Tailwind CSS, React Router, GSAP, Redux Toolkit | Node.js, Express, REST APIs, MongoDB, SQL | Git, code-level debugging, root-cause analysis, release validation |
+
+**B.Tech in Computer Science and Engineering · 2024**  
 **Hackathons:** Smart India Hackathon 2022, Flipkart Grid 5.0, and the GfG Great India Hackathon
+
+---
+
+## Contact
+
+| Let’s talk frontend. | Connect |
+| :--- | :--- |
+| Open to frontend and frontend-leaning full-stack engineering roles. | **[Email Rahul](mailto:Contact.rahulmudgal@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/mudgalrahul/)** · **[GitHub](https://github.com/Rahulmudgal53)** |
 
 <details>
 <summary>Run the portfolio locally</summary>
@@ -62,12 +65,6 @@ npm ci
 npm run dev
 ```
 
-Use `npm run build` to generate `dist/` and `npm run preview` to check it. On Netlify, use `npm run build` and publish `dist/`. Sections are in `src/Components/Resume/`; assets are in `public/` and `src/assets/`. Replace the Web3Forms configuration and résumé link before deploying a copy.
-
-</details>
-
-## Let’s talk frontend
-
-Open to frontend and frontend-leaning full-stack roles. [Connect on LinkedIn](https://www.linkedin.com/in/mudgalrahul/) or [email me](mailto:Contact.rahulmudgal@gmail.com).
+Use `npm run build` to generate `dist/`, and `npm run preview` to check it locally. On Netlify, use `npm run build` and publish `dist/`. Sections are in `src/Components/Resume/`; assets are in `public/` and `src/assets/`. Replace the Web3Forms configuration and résumé link before deploying a copy.
 
 </details>
