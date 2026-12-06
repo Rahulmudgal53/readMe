@@ -1,5 +1,7 @@
 # Rahul Mudgal
 
+![Animated Rahul Mudgal software engineering banner](./rahul-readme-banner.gif)
+
 **Software Engineer at Nagarro · React & JavaScript · Delhi, India**
 
 I build React interfaces for complex workflows. I’ve shipped a live summit frontend, built a full-stack bookstore, and investigated production defects across 12+ enterprise applications at Nagarro.
